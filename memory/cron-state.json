@@ -1,12 +1,12 @@
 {
   "heartbeat": {
     "last_dispatch": "2026-12-07T09:09:46Z",
-    "last_status": "dispatched",
-    "last_failed": "2026-12-06T08:56:25Z",
-    "total_runs": 6,
+    "last_status": "failed",
+    "last_failed": "2026-12-07T09:10:07Z",
+    "total_runs": 7,
     "total_successes": 0,
-    "total_failures": 6,
-    "consecutive_failures": 6,
+    "total_failures": 7,
+    "consecutive_failures": 7,
     "success_rate": 0,
     "last_error": "openrouter: API Error: 402 Insufficient credits. This account never purchased credits. Make sure your key is on the correct account or org, and if so, p"
   }
